@@ -45,3 +45,12 @@ footer{padding:22px 5.5%;display:flex;justify-content:space-between;gap:12px;fon
 .sidebar .tools-title{margin-top:24px}
 .sidebar .small-note{padding:9px 10px;background:#edf4f6;border-left:2px solid var(--turquoise);border-radius:2px}
 @media(max-width:850px){.layer-card{min-width:0}}
+
+/* Catálogo cartográfico organizado por temáticas */
+.category-count{display:inline-block;margin-top:13px;padding:5px 7px;background:#edf6f7;border-radius:3px;color:var(--blue);font:700 9px 'Montserrat',sans-serif}
+.published-heading{margin-top:30px}
+.theme-layers{margin:18px 0 24px}
+.theme-layers-heading{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:12px}
+.theme-layers-heading h3{font:700 14px 'Montserrat',sans-serif;color:var(--navy);margin:0}
+.theme-layers-heading span{font-size:10px;color:var(--muted)}
+.catalog-note{font-size:11px;color:var(--muted);line-height:1.6;padding:12px;background:#fff;border-left:3px solid var(--turquoise)}
