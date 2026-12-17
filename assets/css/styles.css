@@ -18,3 +18,19 @@ footer{padding:22px 5.5%;display:flex;justify-content:space-between;gap:12px;fon
 @media(max-width:1050px){.brand{min-width:250px}.brand-logo{width:195px}.topbar nav{gap:15px}.hero{display:block}.hero-stats{margin-top:36px}}
 @media(max-width:850px){.topbar{padding:0 4%;height:76px}.topbar nav{gap:12px}.topbar nav a{font-size:10px}.brand-logo{width:180px}.brand-section{font-size:9px}.workspace,.content-section{padding:42px 4%}.map-layout{grid-template-columns:1fr}.sidebar{border-right:0;border-bottom:1px solid var(--line)}.map-wrap,#map{min-height:450px;height:450px}.catalog-grid{grid-template-columns:repeat(2,1fr)}.section-heading{align-items:start;flex-direction:column;gap:5px}.layer-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.layer-group-title{grid-column:1/-1}}
 @media(max-width:560px){.topbar nav{display:none}.brand{min-width:0}.brand-logo{width:175px}.brand-divider,.brand-section{display:none}.status{font-size:8px}.hero{padding:52px 6%}.hero h1{font-size:40px}.hero-stats{gap:12px}.hero-stats span{white-space:normal}.catalog-grid{grid-template-columns:1fr 1fr}.section-heading h2{font-size:24px}.layer-list{grid-template-columns:1fr}footer{flex-direction:column}}
+
+.published-heading{margin:34px 0 13px;border-top:1px solid var(--line);padding-top:22px}
+.published-heading h3{font:800 17px 'Montserrat',sans-serif;color:var(--navy);margin:0 0 5px}
+.published-heading p{font-size:11px;color:var(--muted);margin:0}
+.published-layers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.published-card{background:#fff;border:1px solid var(--line);border-radius:5px;padding:16px}
+.published-card h4{font:700 12px 'Montserrat',sans-serif;color:var(--navy);margin:0 0 8px}
+.published-card p{font-size:11px;line-height:1.55;color:var(--muted)}
+.published-card .published-meta{font-size:9px;color:var(--blue);font-weight:700}
+.published-card .secondary-button{margin:12px 0 0}
+.published-card button:disabled{opacity:.6;cursor:wait}
+.feature-popup table{border-collapse:collapse;width:100%;font-size:11px;margin-top:8px}
+.feature-popup th,.feature-popup td{border-bottom:1px solid #e3ebef;padding:5px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.feature-popup th{color:#0A3D62;width:40%}
+@media(max-width:850px){.published-layers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.published-layers{grid-template-columns:1fr}}
