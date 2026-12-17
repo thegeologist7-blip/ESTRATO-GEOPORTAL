@@ -54,3 +54,42 @@ footer{padding:22px 5.5%;display:flex;justify-content:space-between;gap:12px;fon
 .theme-layers-heading h3{font:700 14px 'Montserrat',sans-serif;color:var(--navy);margin:0}
 .theme-layers-heading span{font-size:10px;color:var(--muted)}
 .catalog-note{font-size:11px;color:var(--muted);line-height:1.6;padding:12px;background:#fff;border-left:3px solid var(--turquoise)}
+
+/* Ajuste visual compacto: priorizar el mapa y el catálogo */
+.topbar{height:66px;padding-left:4%;padding-right:4%;gap:16px}
+.brand{min-width:220px;gap:10px}.brand-logo{width:190px}
+.topbar nav{gap:22px}
+.hero{padding:34px 6% 32px;min-height:190px;align-items:center}
+.hero h1{font-size:clamp(30px,3.5vw,42px);letter-spacing:-1.4px;margin:8px 0}
+.hero .eyebrow{margin-bottom:7px;font-size:9px}
+.hero-copy{font-size:13px;line-height:1.5;margin:8px 0;max-width:620px}
+.primary{margin-top:9px;padding:11px 15px;gap:22px;font-size:10px}
+.hero-contours{width:330px;height:260px;top:-65px;right:0}
+.workspace,.content-section{padding:34px 4.5%}
+.section-heading{margin-bottom:15px}
+.section-heading h2{font-size:23px}
+.map-layout{grid-template-columns:230px 1fr;min-height:510px}
+.sidebar{padding:15px}
+.layer-title{margin-top:18px}
+.layer-list{min-height:36px}
+.map-wrap,#map{min-height:510px;height:510px}
+.catalog-grid{gap:10px}
+.catalog-card{padding:15px;min-height:132px}
+.catalog-card h3{font-size:12px;margin:9px 0 5px}
+.catalog-card p{font-size:10px}
+.published-heading{margin-top:24px;padding-top:16px}
+.about{padding:38px 6%}
+.about h2{font-size:29px;margin:8px 0}
+.about>p:last-child{font-size:12px}
+footer{padding:15px 4.5%}
+@media(max-width:850px){
+ .topbar{height:62px}.hero{padding:28px 5%;min-height:0}
+ .map-layout{grid-template-columns:1fr}.map-wrap,#map{height:440px;min-height:440px}
+ .workspace,.content-section{padding:28px 4%}
+}
+@media(max-width:560px){
+ .hero{padding:25px 6%}.hero h1{font-size:31px}
+ .brand-logo{width:165px}.status{font-size:7px}
+ .catalog-grid{grid-template-columns:1fr 1fr}
+ .about{padding:32px 6%}
+}
