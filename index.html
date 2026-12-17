@@ -31,21 +31,21 @@
     <div class="hero-contours" aria-hidden="true"></div>
   </section>
   <section id="visor" class="workspace">
-    <div class="section-heading"><div><p class="eyebrow">EXPLORACIÓN</p><h2>Visor cartográfico</h2></div><span class="hint">Administre capas vectoriales y raster, ajuste su transparencia y consulte su extensión.</span></div>
+    <div class="section-heading"><div><p class="eyebrow">EXPLORACIÓN</p><h2>Visor cartográfico</h2></div><span class="hint">Cada visitante puede cargar, visualizar, organizar y descargar sus propias capas geográficas.</span></div>
     <div class="map-layout">
       <aside class="sidebar">
         <div class="side-title">MAPA BASE</div>
         <label class="field-label" for="basemap">Cartografía de referencia</label>
         <select id="basemap"><option value="osm">OpenStreetMap</option><option value="imagery">Imagen satelital Esri</option><option value="topo">Topográfico OpenTopoMap</option></select>
-        <div class="side-title layer-title">CAPAS ACTIVAS</div>
+        <div class="side-title layer-title">MIS CAPAS</div>
         <div id="layer-list" class="layer-list"><p class="empty">Agregue una capa para comenzar.</p></div>
         <div class="side-title tools-title">INCORPORAR CAPAS</div>
-        <label class="upload-button">＋ Cargar Shapefile (.ZIP)<input id="shapefile-file" type="file" accept=".zip,application/zip" hidden></label>
+        <label class="upload-button">＋ Cargar Shapefile (ZIP)<input id="shapefile-file" type="file" accept=".zip,application/zip" hidden></label>
         <label class="upload-button">＋ Cargar GeoJSON<input id="geojson-file" type="file" accept=".geojson,.json,application/geo+json,application/json" hidden></label>
         <label class="upload-button">＋ Cargar GeoTIFF<input id="geotiff-file" type="file" accept=".tif,.tiff,image/tiff" hidden></label>
         <button id="add-cog" class="secondary-button">＋ Añadir raster COG por URL</button>
         <button id="add-wms" class="secondary-button">＋ Conectar servicio WMS</button>
-        <p class="small-note">Los archivos cargados desde tu equipo se visualizan localmente en tu navegador; no se almacenan ni publican automáticamente.</p>
+        <p class="small-note">Tu espacio de trabajo es independiente: las capas que cargues solo estarán disponibles en tu navegador. Puedes descargarlas o quitarlas cuando quieras.</p>
         <button id="zoom-home" class="text-button">⌖ Volver a Ecuador</button>
       </aside>
       <div class="map-wrap">
