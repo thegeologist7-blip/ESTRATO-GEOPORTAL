@@ -93,3 +93,15 @@ footer{padding:15px 4.5%}
  .catalog-grid{grid-template-columns:1fr 1fr}
  .about{padding:32px 6%}
 }
+/* Presentación directa: el visor comienza inmediatamente bajo el encabezado */
+.hero{display:none!important}
+.workspace{padding-top:20px;padding-bottom:28px}
+.workspace .section-heading{margin-bottom:12px;align-items:center}
+.workspace .section-heading h2{font-size:20px;margin:2px 0}
+.workspace .section-heading .eyebrow{margin-bottom:4px}
+.map-layout{min-height:600px}
+.map-wrap,#map{height:600px;min-height:600px}
+@media(max-width:850px){
+ .workspace{padding-top:16px}
+ .map-wrap,#map{height:480px;min-height:480px}
+}
