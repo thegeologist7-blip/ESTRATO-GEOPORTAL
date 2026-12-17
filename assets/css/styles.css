@@ -115,3 +115,21 @@ footer{padding:15px 4.5%}
 .theme-icon{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:5px;background:#e8f4f5;color:var(--blue);font-size:16px}
 .theme-layers-heading>span{font-size:10px;color:var(--muted);background:#fff;padding:4px 8px;border-radius:12px}
 #published-layers>.catalog-note{margin:0 0 8px}
+
+
+/* Portada institucional restaurada y catálogo único */
+.hero{display:flex!important}
+.hero{padding:38px 6% 34px;min-height:0;align-items:center}
+.hero h1{font-size:clamp(30px,3.5vw,42px);letter-spacing:-1.4px;margin:8px 0}
+.hero .eyebrow{margin-bottom:7px;font-size:9px}
+.hero-copy{font-size:13px;line-height:1.5;margin:8px 0;max-width:620px}
+.primary{margin-top:9px;padding:11px 15px;gap:22px;font-size:10px}
+.hero-stats{margin-top:0}
+.content-section .section-heading{align-items:end}
+.content-section .section-heading h2{font-size:22px}
+.catalog-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.catalog-card{min-height:132px;padding:15px}
+.catalog-card h3{font-size:12px;margin:9px 0 5px}
+.catalog-card p{font-size:10px}
+@media(max-width:850px){.hero{display:block!important;padding:28px 5%}.hero-stats{margin-top:20px}.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.hero{padding:25px 6%}.hero h1{font-size:31px}.catalog-grid{grid-template-columns:1fr 1fr}}
