@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Geoportal técnico de ESTRATO GEOESTUDIOS & LABORATORIO S.A.S.">
+  <title>ESTRATO GEOportal</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">E</span><span><b>ESTRATO</b><small>GEOportal · GEOESTUDIOS & LABORATORIO</small></span></a>
+  <nav><a href="#visor">Visor</a><a href="#catalogo">Cartografía</a><a href="#proyectos">Proyectos</a><a href="#acerca">Acerca de</a></nav>
+  <span class="status"><i></i> PORTAL TÉCNICO</span>
+</header>
+<main>
+  <section class="hero">
+    <div><p class="eyebrow">INFORMACIÓN GEoespacial · ECUADOR</p><h1>Explora el territorio.<br><em>Comprende el espacio.</em></h1>
+    <p class="hero-copy">Plataforma de consulta y visualización de productos cartográficos, topográficos, geológicos y geotécnicos.</p>
+    <a class="primary" href="#visor">Abrir visor cartográfico <span>↗</span></a></div>
+    <div class="hero-stats"><div><b>01</b><span>Visor geoespacial</span></div><div><b>02</b><span>Catálogo cartográfico</span></div><div><b>03</b><span>Proyectos técnicos</span></div></div>
+  </section>
+  <section id="visor" class="workspace">
+    <div class="section-heading"><div><p class="eyebrow">EXPLORACIÓN</p><h2>Visor cartográfico</h2></div><span class="hint">Seleccione mapas base y agregue sus propias capas.</span></div>
+    <div class="map-layout">
+      <aside class="sidebar">
+        <div class="side-title">CONTENIDO DEL MAPA</div>
+        <label class="field-label" for="basemap">Mapa base</label>
+        <select id="basemap"><option value="osm">OpenStreetMap</option><option value="imagery">Imagen satelital</option><option value="topo">Topográfico</option></select>
+        <div class="side-title layer-title">CAPAS DE TRABAJO</div>
+        <div id="layer-list" class="layer-list"><p class="empty">Todavía no hay capas agregadas.</p></div>
+        <div class="side-title">AGREGAR INFORMACIÓN</div>
+        <label class="upload-button">＋ Cargar GeoJSON<input id="geojson-file" type="file" accept=".geojson,.json,application/geo+json,application/json" hidden></label>
+        <button id="add-wms" class="secondary-button">＋ Conectar servicio WMS</button>
+        <p class="small-note">Para visualizar ortofotos y modelos de elevación grandes se habilitará publicación mediante COG y servidor de teselas.</p>
+        <button id="zoom-home" class="text-button">⌖ Volver a Ecuador</button>
+      </aside>
+      <div class="map-wrap"><div id="map" aria-label="Mapa interactivo"></div><div class="map-attribution">ESTRATO GEOportal · Cartografía de referencia</div></div>
+    </div>
+  </section>
+  <section id="catalogo" class="content-section">
+    <div class="section-heading"><div><p class="eyebrow">DATOS ABIERTOS Y PRODUCTOS</p><h2>Biblioteca cartográfica</h2></div><p class="hint">Catálogo inicial de categorías. Las capas reales se incorporarán con sus metadatos y enlaces de servicio.</p></div>
+    <div id="catalog-grid" class="catalog-grid"></div>
+  </section>
+  <section id="proyectos" class="content-section projects">
+    <div class="section-heading"><div><p class="eyebrow">TRABAJOS DESTACADOS</p><h2>Proyectos geoespaciales</h2></div><p class="hint">Publicación de ortofotos, hillshade, modelos digitales y cartografía temática.</p></div>
+    <div class="project-placeholder"><div class="project-symbol">⌁</div><div><h3>Próximamente: proyectos publicados</h3><p>Los proyectos se mostrarán aquí una vez configurado el catálogo y el almacenamiento geoespacial.</p></div></div>
+  </section>
+  <section id="acerca" class="about"><p class="eyebrow">ESTRATO GEOESTUDIOS & LABORATORIO S.A.S.</p><h2>Conocimiento técnico<br>al servicio del territorio.</h2><p>Geoportal para la difusión y consulta de información geoespacial, cartografía temática y productos derivados de estudios especializados.</p></section>
+</main>
+<footer><span>© 2026 ESTRATO GEOESTUDIOS & LABORATORIO S.A.S.</span><span>Geoportal técnico · Versión inicial</span></footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/js/catalog.js"></script><script src="assets/js/map.js"></script><script src="assets/js/app.js"></script>
+</body></html>
