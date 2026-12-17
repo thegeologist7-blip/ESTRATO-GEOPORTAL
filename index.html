@@ -40,6 +40,7 @@
         <div class="side-title layer-title">CAPAS ACTIVAS</div>
         <div id="layer-list" class="layer-list"><p class="empty">Agregue una capa para comenzar.</p></div>
         <div class="side-title tools-title">INCORPORAR CAPAS</div>
+        <label class="upload-button">＋ Cargar Shapefile (.ZIP)<input id="shapefile-file" type="file" accept=".zip,application/zip" hidden></label>
         <label class="upload-button">＋ Cargar GeoJSON<input id="geojson-file" type="file" accept=".geojson,.json,application/geo+json,application/json" hidden></label>
         <label class="upload-button">＋ Cargar GeoTIFF<input id="geotiff-file" type="file" accept=".tif,.tiff,image/tiff" hidden></label>
         <button id="add-cog" class="secondary-button">＋ Añadir raster COG por URL</button>
@@ -68,5 +69,6 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/georaster@1.6.0/dist/georaster.browser.bundle.min.js"></script>
 <script src="https://unpkg.com/georaster-layer-for-leaflet@3.10.0/dist/georaster-layer-for-leaflet.min.js"></script>
+<script src="https://unpkg.com/shpjs@latest/dist/shp.js"></script>
 <script src="assets/js/catalog.js"></script><script src="assets/js/map.js"></script><script src="assets/js/app.js"></script>
 </body></html>
