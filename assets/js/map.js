@@ -50,7 +50,7 @@
  }
  function renderLayers(){
   const box=document.getElementById("layer-list");box.innerHTML="";
-  if(!overlays.size){box.innerHTML='<p class="empty">Aún no hay capas. Cargue un archivo o añada una capa del catálogo.</p>';return}
+  if(!overlays.size){box.innerHTML='<p class="empty">Seleccione una capa del catálogo cartográfico.</p>';return}
   const entries=[...overlays.entries()].reverse();
   entries.forEach(([id,item],index)=>{
    const row=document.createElement("div");row.className="layer-card";
@@ -79,13 +79,15 @@
   const layer=L.geoJSON(data,{style:geoStyle,pointToLayer:(_,latlng)=>L.circleMarker(latlng,{radius:5,color:"#0E7490",fillColor:"#14B8A6",fillOpacity:.8}),onEachFeature:featurePopup});
   addLayer(name,layer,"Vectorial",{...meta,data});if(layer.getBounds().isValid())map.fitBounds(layer.getBounds(),{padding:[20,20]});
  }
- document.getElementById("geojson-file").addEventListener("change",async e=>{
+ const geojsonInput=document.getElementById("geojson-file");
+ if(geojsonInput)geojsonInput.addEventListener("change",async e=>{
   const file=e.target.files[0];if(!file)return;
   try{const data=JSON.parse(await file.text());addGeoJSON(data,file.name,{origin:"local",format:"GeoJSON",downloadBlob:file,downloadName:file.name})}
   catch(err){alert("No se pudo leer el GeoJSON. Verifique que el archivo sea válido.");}
   e.target.value="";
  });
- document.getElementById("shapefile-file").addEventListener("change",async e=>{
+ const shapefileInput=document.getElementById("shapefile-file");
+ if(shapefileInput)shapefileInput.addEventListener("change",async e=>{
   const file=e.target.files[0];if(!file)return;setStatus("Procesando Shapefile ZIP…");
   try{
    if(typeof shp!=="function")throw new Error("No se ha cargado el lector Shapefile. Recargue la página.");
@@ -104,20 +106,23 @@
   const raster=await parseGeoraster(source),layer=new GeoRasterLayer({georaster:raster,opacity:.85,resolution:256});
   addLayer(name,layer,"Raster",meta);const bounds=layer.getBounds();if(bounds?.isValid?.())map.fitBounds(bounds,{padding:[20,20]});
  }
- document.getElementById("geotiff-file").addEventListener("change",async e=>{
+ const geotiffInput=document.getElementById("geotiff-file");
+ if(geotiffInput)geotiffInput.addEventListener("change",async e=>{
   const file=e.target.files[0];if(!file)return;setStatus("Leyendo GeoTIFF…");
   try{await addRaster(await file.arrayBuffer(),file.name,{origin:"local",format:"GeoTIFF",downloadBlob:file,downloadName:file.name});setStatus("GeoTIFF cargado localmente · "+file.name)}
   catch(err){console.error(err);alert("No fue posible visualizar el GeoTIFF: "+err.message);setStatus("Error al cargar GeoTIFF")}
   e.target.value="";
  });
- document.getElementById("add-cog").addEventListener("click",async()=>{
+ const addCogButton=document.getElementById("add-cog");
+ if(addCogButton)addCogButton.addEventListener("click",async()=>{
   const url=prompt("URL HTTPS del GeoTIFF optimizado para nube (COG):");if(!url)return;
   if(!/^https:\/\//i.test(url.trim())){alert("Por seguridad, ingrese una URL HTTPS.");return}
   const name=prompt("Nombre de la capa:","Raster COG");if(!name)return;setStatus("Conectando raster COG…");
   try{await addRaster(url.trim(),name,{origin:"remote",type:"COG",format:"COG",downloadUrl:url.trim(),downloadName:safeName(name)+".tif"});setStatus("Raster COG conectado · "+name)}
   catch(err){console.error(err);alert("No se pudo leer el COG. Verifique URL, permisos CORS y compatibilidad del archivo.");setStatus("Error al conectar COG")}
  });
- document.getElementById("add-wms").addEventListener("click",()=>{
+ const addWmsButton=document.getElementById("add-wms");
+ if(addWmsButton)addWmsButton.addEventListener("click",()=>{
   const url=prompt("URL del servicio WMS, por ejemplo https://servidor/geoserver/wms");if(!url)return;
   const clean=url.trim(),name=prompt("Nombre para mostrar:","Servicio WMS");if(!name)return;
   const layerName=prompt("Nombre técnico de la capa (parámetro LAYERS):");if(!layerName)return;
