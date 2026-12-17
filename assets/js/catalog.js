@@ -1,11 +1,11 @@
-// Catálogo demostrativo. Sustituir o ampliar con capas verificadas y metadatos reales.
+// Temáticas del catálogo cartográfico general de ESTRATO.
 window.ESTRATO_CATALOG = [
- {icon:"▧",title:"Modelos de elevación",description:"DEM, DSM, DTM y derivados topográficos."},
- {icon:"◩",title:"Relieve sombreado",description:"Hillshade y visualización de formas del terreno."},
- {icon:"⌗",title:"Curvas de nivel",description:"Cartografía altimétrica y cotas."},
- {icon:"▦",title:"Ortofotografía",description:"Ortomosaicos y productos fotogramétricos."},
- {icon:"⌁",title:"Hidrografía",description:"Ríos, quebradas, drenajes y cuerpos de agua."},
- {icon:"⌖",title:"Red vial",description:"Vías, caminos y conectividad territorial."},
- {icon:"◇",title:"Geología y geomorfología",description:"Unidades geológicas y geoformas."},
- {icon:"▤",title:"Cobertura y uso del suelo",description:"Clases temáticas de cobertura terrestre."}
+ {id:"base",icon:"▧",title:"Cartografía base",description:"Límites administrativos, vías, poblados, hidrografía, curvas de nivel y toponimia."},
+ {id:"dem",icon:"◩",title:"Modelos digitales del terreno (DEM)",description:"DEM, MDE, pendientes, orientación, relieve sombreado y derivados topográficos."},
+ {id:"cobertura",icon:"▦",title:"Cobertura y uso del suelo",description:"Cobertura vegetal, uso del suelo, ecosistemas y cambios de cobertura."},
+ {id:"geologia",icon:"◇",title:"Geología",description:"Unidades litológicas, formaciones geológicas, fallas y estructuras."},
+ {id:"geomorfologia",icon:"⌁",title:"Geomorfología",description:"Unidades geomorfológicas, formas del relieve, procesos y morfodinámica."},
+ {id:"riesgos",icon:"⚠",title:"Gestión de riesgos",description:"Susceptibilidad, amenazas, vulnerabilidad y riesgos naturales."},
+ {id:"uav",icon:"▤",title:"Imágenes y productos UAV",description:"Ortomosaicos, imágenes satelitales y productos fotogramétricos."},
+ {id:"hidrologia",icon:"≈",title:"Hidrología e hidrografía",description:"Cuencas, subcuencas, redes de drenaje y variables hidrológicas."}
 ];
