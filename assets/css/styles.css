@@ -34,3 +34,14 @@ footer{padding:22px 5.5%;display:flex;justify-content:space-between;gap:12px;fon
 .feature-popup th{color:#0A3D62;width:40%}
 @media(max-width:850px){.published-layers{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.published-layers{grid-template-columns:1fr}}
+
+/* Controles del espacio de trabajo personal de cada visitante */
+.layer-card{padding:9px;margin-bottom:8px;box-shadow:0 1px 3px #0a3d6208}
+.layer-card-top{gap:5px}
+.layer-action.download{color:#087b68;background:#e7f6f2;font-weight:800}
+.layer-action.download:hover{background:#cceee5}
+.layer-format{margin:6px 0 0 22px;font-size:8px;color:#8495a1;letter-spacing:.15px}
+.layer-card-top .layer-name{font-weight:600;color:#25465b}
+.sidebar .tools-title{margin-top:24px}
+.sidebar .small-note{padding:9px 10px;background:#edf4f6;border-left:2px solid var(--turquoise);border-radius:2px}
+@media(max-width:850px){.layer-card{min-width:0}}
