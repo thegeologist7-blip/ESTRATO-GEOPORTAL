@@ -105,3 +105,13 @@ footer{padding:15px 4.5%}
  .workspace{padding-top:16px}
  .map-wrap,#map{height:480px;min-height:480px}
 }
+
+
+/* Catálogo unificado: una sola lista temática, sin bloques duplicados */
+.theme-layers{margin:0;padding:13px 0;border-bottom:1px solid var(--line)}
+.theme-layers-heading{padding:0 2px;margin:0 0 10px;border:0}
+.theme-name-wrap{display:flex;align-items:center;gap:9px}
+.theme-name-wrap h3{font-size:13px}
+.theme-icon{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:5px;background:#e8f4f5;color:var(--blue);font-size:16px}
+.theme-layers-heading>span{font-size:10px;color:var(--muted);background:#fff;padding:4px 8px;border-radius:12px}
+#published-layers>.catalog-note{margin:0 0 8px}
