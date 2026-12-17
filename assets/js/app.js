@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded",async()=>{
  host.innerHTML="";
  categories.forEach(category=>{
   const items=published.filter(layer=>(layer.category||"base")===category.id);
-  const section=document.createElement("section");section.className="theme-layers";
+  const section=document.createElement("section");section.className="theme-layers";section.id="grupo-"+category.id;
   const heading=document.createElement("div");heading.className="theme-layers-heading";
   const title=document.createElement("h3");title.textContent=category.title;
   const total=document.createElement("span");total.textContent=items.length+" capas";
