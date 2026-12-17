@@ -1,5 +1,6 @@
 {
-  "version": 1,
-  "description": "Catalogo publico de capas geoespaciales ESTRATO. Agregue aqui servicios verificados.",
+  "version": 2,
+  "description": "Catálogo general de cartografía organizado por temáticas. Cada capa debe incluir su categoría y un servicio geoespacial verificado.",
+  "categories": ["base", "dem", "cobertura", "geologia", "geomorfologia", "riesgos", "uav", "hidrologia"],
   "layers": []
 }
