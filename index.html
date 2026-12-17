@@ -25,27 +25,19 @@
 <main>
   <section class="hero">
     <div class="hero-copy-wrap"><p class="eyebrow">GEOCIENCIAS · GEOTECNIA · CARTOGRAFÍA</p><h1>Explora el territorio.<br><em>Comprende el espacio.</em></h1>
-    <p class="hero-copy">Información geoespacial, cartografía temática y productos técnicos para el análisis y la gestión del territorio.</p>
-    <a class="primary" href="#visor">Abrir visor cartográfico <span>↗</span></a></div>
-    <div class="hero-stats"><div><b>01</b><span>Visor geoespacial</span></div><div><b>02</b><span>Cartografía base</span></div><div><b>03</b><span>Proyectos técnicos</span></div></div>
+    <p class="hero-copy">Consulta y explora información geográfica del Ecuador mediante un visor cartográfico temático.</p>
+    <a class="primary" href="#catalogo">Explorar cartografía <span>↗</span></a></div>
     <div class="hero-contours" aria-hidden="true"></div>
   </section>
   <section id="visor" class="workspace">
-    <div class="section-heading"><div><p class="eyebrow">EXPLORACIÓN</p><h2>Visor cartográfico</h2></div><span class="hint">Cada visitante puede cargar, visualizar, organizar y descargar sus propias capas geográficas.</span></div>
+    <div class="section-heading"><div><p class="eyebrow">EXPLORACIÓN</p><h2>Visor cartográfico</h2></div><span class="hint">Selecciona las capas del catálogo temático y visualízalas en el mapa.</span></div>
     <div class="map-layout">
       <aside class="sidebar">
         <div class="side-title">MAPA BASE</div>
         <label class="field-label" for="basemap">Cartografía de referencia</label>
         <select id="basemap"><option value="osm">OpenStreetMap</option><option value="imagery">Imagen satelital Esri</option><option value="topo">Topográfico OpenTopoMap</option></select>
-        <div class="side-title layer-title">MIS CAPAS</div>
-        <div id="layer-list" class="layer-list"><p class="empty">Agregue una capa para comenzar.</p></div>
-        <div class="side-title tools-title">INCORPORAR CAPAS</div>
-        <label class="upload-button">＋ Cargar Shapefile (ZIP)<input id="shapefile-file" type="file" accept=".zip,application/zip" hidden></label>
-        <label class="upload-button">＋ Cargar GeoJSON<input id="geojson-file" type="file" accept=".geojson,.json,application/geo+json,application/json" hidden></label>
-        <label class="upload-button">＋ Cargar GeoTIFF<input id="geotiff-file" type="file" accept=".tif,.tiff,image/tiff" hidden></label>
-        <button id="add-cog" class="secondary-button">＋ Añadir raster COG por URL</button>
-        <button id="add-wms" class="secondary-button">＋ Conectar servicio WMS</button>
-        <p class="small-note">Tu espacio de trabajo es independiente: las capas que cargues solo estarán disponibles en tu navegador. Puedes descargarlas o quitarlas cuando quieras.</p>
+        <div class="side-title layer-title">CAPAS ACTIVAS</div>
+        <div id="layer-list" class="layer-list"><p class="empty">Seleccione una capa del catálogo para comenzar.</p></div>
         <button id="zoom-home" class="text-button">⌖ Volver a Ecuador</button>
       </aside>
       <div class="map-wrap">
